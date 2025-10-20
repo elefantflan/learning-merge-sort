@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fibs(input){
+            const array = []
+            array[0] = 0
+            array[1] = 1
+            for (i=2;i<input;i++){
+                const currentElement = array[i]
+                const first = array[array.length - 2]
+                const second = array[array.length - 1]
+                const nextElement = first + second
+                array[i]=nextElement
+            }
+            return array
+        }
+
+        console.log(fibs(8))
+
+        function fibsRec(n){
+            if(n<=1) return n;
+            return fibsRec(n - 1) + fibsRec(n - 2)
+        }
+
+        console.log(fibsRec(8))
+    </script>
+</body>
+</html>
