@@ -15,6 +15,11 @@
 
         function mergeSort(array){
             if(array.length <= 1) return array;
+            const half = Math.floor(array.length / 2)
+            const first = array.slice(0,half)
+            const second = array.slice(half)
+            // return array with one element within array
+            
         }
 
         console.log(mergeSort(exampleOne))
